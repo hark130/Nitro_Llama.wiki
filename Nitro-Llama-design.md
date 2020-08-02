@@ -1,4 +1,10 @@
-The Nitro Llama project consists of two halves that work together:
+The Nitro Llama project consists of two halves that work together, a REST backend and a Single Page Application frontend.
 
-1. A REST backend written in Go. This interface exchanges data in the JSON format.
-2. A HTML/CSS/JS front end that requests data from the backend and displays it in a user-friendly format.
+## REST Backend
+* The backend will be implemented in Go
+* The backend will exchange data in the JSON format
+
+## Single Page Application Frontend
+* The frontend will be implemented using HTML, CSS, and JavaScript
+* The frontend will use the Bootstrap framework to display information
+* The frontend will use the Fetch API to interact with the backend
