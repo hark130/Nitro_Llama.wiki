@@ -19,6 +19,13 @@ On the Subject of Keypads...
 | 13 | ![AT](https://vignette.wikia.nocookie.net/ktane/images/b/b7/Keypad13.png/revision/latest?cb=20200602190655) | AT | | |
 | 14 | ![AE](https://vignette.wikia.nocookie.net/ktane/images/f/f0/Keypad14.png/revision/latest?cb=20200602190655) | AE | | |
 | 15 | ![Melted Three](https://vignette.wikia.nocookie.net/ktane/images/3/30/Keypad15.png/revision/latest?cb=20200602190655) | Melted Three | | |
+| 16 | ![Euro](https://vignette.wikia.nocookie.net/ktane/images/6/6b/Keypad16.png/revision/latest?cb=20200602190656) | | |
+| 17 | ![Circle](https://vignette.wikia.nocookie.net/ktane/images/9/91/Keypad17.png/revision/latest?cb=20200602190656) | | UNUSED |
+| 18 | ![N With Hat](https://vignette.wikia.nocookie.net/ktane/images/d/d4/Keypad18.png/revision/latest?cb=20200602190657) | | |
+| 19 | ![Dragon](https://vignette.wikia.nocookie.net/ktane/images/3/32/Keypad19.png/revision/latest?cb=20200602190657) | | |
+| 20 | ![Question Mark](https://vignette.wikia.nocookie.net/ktane/images/3/34/Keypad20.png/revision/latest?cb=20200602190658) | | |
+| 21 | ![Paragraph](https://vignette.wikia.nocookie.net/ktane/images/7/7d/Keypad21.png/revision/latest?cb=20200602191353) | | |
+
 
 **NOTES:**
 * These symbol images and names were shamelessly "lifted" from the the [Keep Talking and Nobody Explodes Wiki](https://ktane.fandom.com/wiki/Keypad)
