@@ -9,6 +9,10 @@ On the Subject of Keypads...
 | 3 | ![Hollow Star](https://vignette.wikia.nocookie.net/ktane/images/3/3d/Keypad03.png/revision/latest?cb=20200602190650) | Hollow Star | | |
 | 4 | ![Smiley Face](https://vignette.wikia.nocookie.net/ktane/images/1/16/Keypad04.png/revision/latest?cb=20200602190650) | | |
 | 5 | ![Double K](https://vignette.wikia.nocookie.net/ktane/images/6/67/Keypad05.png/revision/latest?cb=20200602190651) | Double K | | |
+| 6 | ![Omega](https://vignette.wikia.nocookie.net/ktane/images/2/27/Keypad06.png/revision/latest?cb=20200602190651) | Omega | | |
+| 7 | ![Squid Knife](https://vignette.wikia.nocookie.net/ktane/images/e/e4/Keypad07.png/revision/latest?cb=20200602190652) | Squid Knife | Alien with a stick | | |
+| 8 | ![Pumpkin](https://vignette.wikia.nocookie.net/ktane/images/9/9e/Keypad08.png/revision/latest?cb=20200602190652) | Pumpkin | | |
+| 9 | ![Hook N](https://vignette.wikia.nocookie.net/ktane/images/9/9d/Keypad09.png/revision/latest?cb=20200602190653) | Hook N | Fancy H | |
 
 **NOTES:**
 * These symbol images and names were shamelessly "lifted" from the the [Keep Talking and Nobody Explodes Wiki](https://ktane.fandom.com/wiki/Keypad)
