@@ -2,9 +2,9 @@
 
 On the Subject of Keypads...
 
-| Number | Picture | Real Name | Nickname |
-| :----: | :-----: | :-------- | :------- |
-| 1      |         |           |          |
+| Number | Picture | Real Name | Nickname | Note |
+| :----: | :-----: | :-------- | :------- | :--- |
+| 1      | ![Copyright](https://vignette.wikia.nocookie.net/ktane/images/0/0b/Keypad01.png/revision/latest?cb=20200602190649) | Copyright | | |
 
 **NOTES:**
 * These symbol images and names were shamelessly "lifted" from the the [Keep Talking and Nobody Explodes Wiki](https://ktane.fandom.com/wiki/Keypad)
