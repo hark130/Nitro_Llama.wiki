@@ -7,7 +7,7 @@ On the Subject of Keypads...
 | 1      | ![Copyright](https://vignette.wikia.nocookie.net/ktane/images/0/0b/Keypad01.png/revision/latest?cb=20200602190649) | Copyright | | |
 | 2 | ![Filled Star](https://vignette.wikia.nocookie.net/ktane/images/f/f9/Keypad02.png/revision/latest?cb=20200602190650) | Filled Star | | |
 | 3 | ![Hollow Star](https://vignette.wikia.nocookie.net/ktane/images/3/3d/Keypad03.png/revision/latest?cb=20200602190650) | Hollow Star | | |
-| 4 | ![Smiley Face](https://vignette.wikia.nocookie.net/ktane/images/1/16/Keypad04.png/revision/latest?cb=20200602190650) | | |
+| 4 | ![Smiley Face](https://vignette.wikia.nocookie.net/ktane/images/1/16/Keypad04.png/revision/latest?cb=20200602190650) | Smiley Face | | |
 | 5 | ![Double K](https://vignette.wikia.nocookie.net/ktane/images/6/67/Keypad05.png/revision/latest?cb=20200602190651) | Double K | | |
 | 6 | ![Omega](https://vignette.wikia.nocookie.net/ktane/images/2/27/Keypad06.png/revision/latest?cb=20200602190651) | Omega | | |
 | 7 | ![Squid Knife](https://vignette.wikia.nocookie.net/ktane/images/e/e4/Keypad07.png/revision/latest?cb=20200602190652) | Squid Knife | Alien with a stick | | |
