@@ -17,7 +17,7 @@ On the Subject of Keypads...
 | 11 | ![Six](https://vignette.wikia.nocookie.net/ktane/images/0/03/Keypad11.png/revision/latest?cb=20200602190654) | Six | Lazy six, G | |
 | 12 | ![Squiggly N](https://vignette.wikia.nocookie.net/ktane/images/5/50/Keypad12.png/revision/latest?cb=20200602190654) | Squiggly N | | |
 | 13 | ![AT](https://vignette.wikia.nocookie.net/ktane/images/b/b7/Keypad13.png/revision/latest?cb=20200602190655) | AT | | |
-| 14 | ![AE](https://vignette.wikia.nocookie.net/ktane/images/f/f0/Keypad14.png/revision/latest?cb=20200602190655) | AE | | |
+| 14 | ![ae](https://vignette.wikia.nocookie.net/ktane/images/f/f0/Keypad14.png/revision/latest?cb=20200602190655) | ae | | |
 | 15 | ![Melted Three](https://vignette.wikia.nocookie.net/ktane/images/3/30/Keypad15.png/revision/latest?cb=20200602190655) | Melted Three | | |
 | 16 | ![Euro](https://vignette.wikia.nocookie.net/ktane/images/6/6b/Keypad16.png/revision/latest?cb=20200602190656) | Euro | | |
 | 17 | ![Circle](https://vignette.wikia.nocookie.net/ktane/images/9/91/Keypad17.png/revision/latest?cb=20200602190656) | Circle | | UNUSED |
