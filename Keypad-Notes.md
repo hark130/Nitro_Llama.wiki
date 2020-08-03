@@ -32,6 +32,9 @@ On the Subject of Keypads...
 | 26 | ![Cursive](https://vignette.wikia.nocookie.net/ktane/images/b/b3/Keypad26.png/revision/latest?cb=20200602191357) | Cursive | Squiggly | |
 | 27 | ![Tracks](https://vignette.wikia.nocookie.net/ktane/images/7/70/Keypad27.png/revision/latest?cb=20200602191357) | Tracks | | |
 | 28 | ![Balloon](https://vignette.wikia.nocookie.net/ktane/images/0/06/Keypad28.png/revision/latest?cb=20200602191357) | Balloon | O With A Tail | |
+| 29 | ![Weird Nose](https://vignette.wikia.nocookie.net/ktane/images/b/b0/Keypad29.png/revision/latest?cb=20200602191358) | Weird Nose | | UNUSED |
+| 30 | ![Upside Down Y](https://vignette.wikia.nocookie.net/ktane/images/1/16/Keypad30.png/revision/latest?cb=20200602191358) | Upside Down Y | | |
+| 31 | ![bt](https://vignette.wikia.nocookie.net/ktane/images/2/27/Keypad31.png/revision/latest?cb=20200602191359) | bt | Upside Down P With T | |
 
 
 **NOTES:**
