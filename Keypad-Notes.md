@@ -16,7 +16,9 @@ On the Subject of Keypads...
 | 10 | ![Teepee](https://vignette.wikia.nocookie.net/ktane/images/f/f4/Keypad10.png/revision/latest?cb=20200602190653) | Teepee | | UNUSED |
 | 11 | ![Six](https://vignette.wikia.nocookie.net/ktane/images/0/03/Keypad11.png/revision/latest?cb=20200602190654) | Six | Lazy six, G | |
 | 12 | ![Squiggly N](https://vignette.wikia.nocookie.net/ktane/images/5/50/Keypad12.png/revision/latest?cb=20200602190654) | Squiggly N | | |
-
+| 13 | ![AT](https://vignette.wikia.nocookie.net/ktane/images/b/b7/Keypad13.png/revision/latest?cb=20200602190655) | AT | | |
+| 14 | ![AE](https://vignette.wikia.nocookie.net/ktane/images/f/f0/Keypad14.png/revision/latest?cb=20200602190655) | AE | | |
+| 15 | ![Melted Three](https://vignette.wikia.nocookie.net/ktane/images/3/30/Keypad15.png/revision/latest?cb=20200602190655) | Melted Three | | |
 
 **NOTES:**
 * These symbol images and names were shamelessly "lifted" from the the [Keep Talking and Nobody Explodes Wiki](https://ktane.fandom.com/wiki/Keypad)
