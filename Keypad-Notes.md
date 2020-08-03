@@ -19,12 +19,19 @@ On the Subject of Keypads...
 | 13 | ![AT](https://vignette.wikia.nocookie.net/ktane/images/b/b7/Keypad13.png/revision/latest?cb=20200602190655) | AT | | |
 | 14 | ![AE](https://vignette.wikia.nocookie.net/ktane/images/f/f0/Keypad14.png/revision/latest?cb=20200602190655) | AE | | |
 | 15 | ![Melted Three](https://vignette.wikia.nocookie.net/ktane/images/3/30/Keypad15.png/revision/latest?cb=20200602190655) | Melted Three | | |
-| 16 | ![Euro](https://vignette.wikia.nocookie.net/ktane/images/6/6b/Keypad16.png/revision/latest?cb=20200602190656) | | |
-| 17 | ![Circle](https://vignette.wikia.nocookie.net/ktane/images/9/91/Keypad17.png/revision/latest?cb=20200602190656) | | UNUSED |
-| 18 | ![N With Hat](https://vignette.wikia.nocookie.net/ktane/images/d/d4/Keypad18.png/revision/latest?cb=20200602190657) | | |
-| 19 | ![Dragon](https://vignette.wikia.nocookie.net/ktane/images/3/32/Keypad19.png/revision/latest?cb=20200602190657) | | |
-| 20 | ![Question Mark](https://vignette.wikia.nocookie.net/ktane/images/3/34/Keypad20.png/revision/latest?cb=20200602190658) | | |
-| 21 | ![Paragraph](https://vignette.wikia.nocookie.net/ktane/images/7/7d/Keypad21.png/revision/latest?cb=20200602191353) | | |
+| 16 | ![Euro](https://vignette.wikia.nocookie.net/ktane/images/6/6b/Keypad16.png/revision/latest?cb=20200602190656) | Euro | | |
+| 17 | ![Circle](https://vignette.wikia.nocookie.net/ktane/images/9/91/Keypad17.png/revision/latest?cb=20200602190656) | Circle | | UNUSED |
+| 18 | ![N With Hat](https://vignette.wikia.nocookie.net/ktane/images/d/d4/Keypad18.png/revision/latest?cb=20200602190657) | N With Hat | | |
+| 19 | ![Dragon](https://vignette.wikia.nocookie.net/ktane/images/3/32/Keypad19.png/revision/latest?cb=20200602190657) | Dragon | | |
+| 20 | ![Question Mark](https://vignette.wikia.nocookie.net/ktane/images/3/34/Keypad20.png/revision/latest?cb=20200602190658) | Question Mark | |
+| 21 | ![Paragraph](https://vignette.wikia.nocookie.net/ktane/images/7/7d/Keypad21.png/revision/latest?cb=20200602191353) | Paragraph | | |
+| 22 | ![Right C](https://vignette.wikia.nocookie.net/ktane/images/2/28/Keypad22.png/revision/latest?cb=20200602191353) | Right C | | |
+| 23 | ![Left C](https://vignette.wikia.nocookie.net/ktane/images/d/d8/Keypad23.png/revision/latest?cb=20200602191355) | Left C | | |
+| 24 | ![Pitchfork](https://vignette.wikia.nocookie.net/ktane/images/5/5c/Keypad24.png/revision/latest?cb=20200602191356) | Pitchfork | | |
+| 25 | ![Tripod](https://vignette.wikia.nocookie.net/ktane/images/a/aa/Keypad25.png/revision/latest?cb=20200602191356) | Tripod | Alien | |
+| 26 | ![Cursive](https://vignette.wikia.nocookie.net/ktane/images/b/b3/Keypad26.png/revision/latest?cb=20200602191357) | Cursive | Squiggly | |
+| 27 | ![Tracks](https://vignette.wikia.nocookie.net/ktane/images/7/70/Keypad27.png/revision/latest?cb=20200602191357) | Tracks | | |
+| 28 | ![Balloon](https://vignette.wikia.nocookie.net/ktane/images/0/06/Keypad28.png/revision/latest?cb=20200602191357) | Balloon | O With A Tail | |
 
 
 **NOTES:**
