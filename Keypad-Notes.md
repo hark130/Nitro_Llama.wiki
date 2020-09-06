@@ -30,7 +30,7 @@ On the Subject of Keypads...
 | 24 | ![Pitchfork](https://vignette.wikia.nocookie.net/ktane/images/5/5c/Keypad24.png/revision/latest?cb=20200602191356) | Pitchfork | | |
 | 25 | ![Tripod](https://vignette.wikia.nocookie.net/ktane/images/a/aa/Keypad25.png/revision/latest?cb=20200602191356) | Tripod | Alien | |
 | 26 | ![Cursive](https://vignette.wikia.nocookie.net/ktane/images/b/b3/Keypad26.png/revision/latest?cb=20200602191357) | Cursive | Squiggly | |
-| 27 | ![Tracks](https://vignette.wikia.nocookie.net/ktane/images/7/70/Keypad27.png/revision/latest?cb=20200602191357) | Tracks | | |
+| 27 | ![Tracks](https://vignette.wikia.nocookie.net/ktane/images/7/70/Keypad27.png/revision/latest?cb=20200602191357) | Tracks | Double Plus Sign | |
 | 28 | ![Balloon](https://vignette.wikia.nocookie.net/ktane/images/0/06/Keypad28.png/revision/latest?cb=20200602191357) | Balloon | O With A Tail | |
 | 29 | ![Weird Nose](https://vignette.wikia.nocookie.net/ktane/images/b/b0/Keypad29.png/revision/latest?cb=20200602191358) | Weird Nose | | UNUSED |
 | 30 | ![Upside Down Y](https://vignette.wikia.nocookie.net/ktane/images/1/16/Keypad30.png/revision/latest?cb=20200602191358) | Upside Down Y | | |
