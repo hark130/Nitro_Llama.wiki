@@ -11,7 +11,7 @@ On the Subject of Keypads...
 | 5 | ![Double K](https://vignette.wikia.nocookie.net/ktane/images/6/67/Keypad05.png/revision/latest?cb=20200602190651) | Double K | | |
 | 6 | ![Omega](https://vignette.wikia.nocookie.net/ktane/images/2/27/Keypad06.png/revision/latest?cb=20200602190651) | Omega | | |
 | 7 | ![Squid Knife](https://vignette.wikia.nocookie.net/ktane/images/e/e4/Keypad07.png/revision/latest?cb=20200602190652) | Squid Knife | Alien with a stick | | |
-| 8 | ![Pumpkin](https://vignette.wikia.nocookie.net/ktane/images/9/9e/Keypad08.png/revision/latest?cb=20200602190652) | Pumpkin | | |
+| 8 | ![Pumpkin](https://vignette.wikia.nocookie.net/ktane/images/9/9e/Keypad08.png/revision/latest?cb=20200602190652) | Pumpkin | Butt Chin | |
 | 9 | ![Hook N](https://vignette.wikia.nocookie.net/ktane/images/9/9d/Keypad09.png/revision/latest?cb=20200602190653) | Hook N | Fancy H | |
 | 10 | ![Teepee](https://vignette.wikia.nocookie.net/ktane/images/f/f4/Keypad10.png/revision/latest?cb=20200602190653) | Teepee | | UNUSED |
 | 11 | ![Six](https://vignette.wikia.nocookie.net/ktane/images/0/03/Keypad11.png/revision/latest?cb=20200602190654) | Six | Lazy six, G | |
